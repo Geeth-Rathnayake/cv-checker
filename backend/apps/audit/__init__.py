@@ -1,0 +1,1 @@
+﻿"""Immutable recruitment audit trail."""

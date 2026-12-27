@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ats-ai-engine"
+version = "0.1.0"
+description = "Local-first NLP, document parsing, and semantic matching engine for the ATS."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "sentence-transformers",
+    "torch",
+    "transformers",
+    "spacy",
+    "numpy",
+    "scikit-learn",
+    "pypdf",
+    "python-docx",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ai_engine*"]
